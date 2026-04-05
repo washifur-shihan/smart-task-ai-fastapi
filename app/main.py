@@ -3,7 +3,7 @@ from app.api.routes import auth, tasks, ai
 from app.db.session import Base, engine
 from app.models import user, task
 
-Base.metadata.create_all(bind=engine)
+# Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
     title="Smart Task API",
